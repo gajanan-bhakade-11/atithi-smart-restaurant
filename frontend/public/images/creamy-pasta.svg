@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#2A040D"/>
+  <circle cx="400" cy="290" r="205" fill="#FAF5EE" stroke="#C89B3C" stroke-width="4"/>
+  <circle cx="400" cy="290" r="155" fill="#F2DEC1"/>
+  <path d="M295 270 Q340 230 390 270 T495 265" stroke="#E2B96B" stroke-width="18" stroke-linecap="round"/>
+  <path d="M290 305 Q350 265 415 305 T510 300" stroke="#D9A852" stroke-width="18" stroke-linecap="round"/>
+  <path d="M320 335 Q375 300 440 332 T490 328" stroke="#E7C784" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="365" cy="275" r="10" fill="#4A7C44"/>
+  <circle cx="430" cy="295" r="9" fill="#B83B28"/>
+  <circle cx="395" cy="322" r="8" fill="#4A7C44"/>
+  <text x="400" y="545" text-anchor="middle" fill="#E2BE6E" font-family="Georgia, serif" font-size="24" letter-spacing="4">ARTISANAL PASTA</text>
+</svg>

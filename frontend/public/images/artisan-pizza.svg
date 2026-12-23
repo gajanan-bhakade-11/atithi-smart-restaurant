@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#2A040D"/>
+  <circle cx="400" cy="295" r="210" fill="#E7C489" stroke="#A67D27" stroke-width="8"/>
+  <circle cx="400" cy="295" r="180" fill="#B83628"/>
+  <circle cx="400" cy="295" r="165" fill="#F3D683" opacity="0.9"/>
+  <line x1="400" y1="100" x2="400" y2="490" stroke="#78122B" stroke-width="2" opacity="0.35"/>
+  <line x1="205" y1="295" x2="595" y2="295" stroke="#78122B" stroke-width="2" opacity="0.35"/>
+  <rect x="315" y="210" width="38" height="32" rx="6" fill="#FAF5EE" stroke="#C89B3C" stroke-width="2"/>
+  <rect x="445" y="235" width="38" height="32" rx="6" fill="#FAF5EE" stroke="#C89B3C" stroke-width="2"/>
+  <rect x="345" y="330" width="38" height="32" rx="6" fill="#FAF5EE" stroke="#C89B3C" stroke-width="2"/>
+  <rect x="435" y="340" width="38" height="32" rx="6" fill="#FAF5EE" stroke="#C89B3C" stroke-width="2"/>
+  <circle cx="385" cy="255" r="10" fill="#4A7C44"/>
+  <circle cx="425" cy="305" r="10" fill="#4A7C44"/>
+  <circle cx="325" cy="305" r="10" fill="#8C1D35"/>
+  <text x="400" y="545" text-anchor="middle" fill="#E2BE6E" font-family="Georgia, serif" font-size="24" letter-spacing="4">STONE-BAKED PIZZA</text>
+</svg>

@@ -1,0 +1,76 @@
+{
+  "name": "Atithi Smart Restaurant — Order, Payment & Alert Automation",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "atithi-events",
+        "responseMode": "onReceived",
+        "options": {}
+      },
+      "id": "webhook-trigger",
+      "name": "Atithi Backend Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            { "conditions": { "string": [{ "value1": "={{$json.body.event}}", "value2": "order.created" }] }, "outputKey": "order_created" },
+            { "conditions": { "string": [{ "value1": "={{$json.body.event}}", "value2": "payment.confirmed" }] }, "outputKey": "payment_confirmed" },
+            { "conditions": { "string": [{ "value1": "={{$json.body.event}}", "value2": "payment.failed" }] }, "outputKey": "payment_failed" },
+            { "conditions": { "string": [{ "value1": "={{$json.body.event}}", "value2": "order.ready" }] }, "outputKey": "order_ready" },
+            { "conditions": { "string": [{ "value1": "={{$json.body.event}}", "value2": "order.served" }] }, "outputKey": "order_served" },
+            { "conditions": { "string": [{ "value1": "={{$json.body.event}}", "value2": "inventory.low_stock" }] }, "outputKey": "low_stock" },
+            { "conditions": { "string": [{ "value1": "={{$json.body.event}}", "value2": "daily.sales_summary" }] }, "outputKey": "daily_summary" }
+          ]
+        }
+      },
+      "id": "event-router",
+      "name": "Route Atithi Event",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3,
+      "position": [520, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "=https://graph.facebook.com/v20.0/{{$env.WHATSAPP_PHONE_NUMBER_ID}}/messages",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "Authorization", "value": "=Bearer {{$env.WHATSAPP_ACCESS_TOKEN}}" }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"messaging_product\": \"whatsapp\",\n  \"to\": \"{{$json.body.data.customerPhone || $env.WHATSAPP_ADMIN_PHONE}}\",\n  \"type\": \"template\",\n  \"template\": {\n    \"name\": \"atithi_order_update\",\n    \"language\": { \"code\": \"en\" }\n  }\n}"
+      },
+      "id": "whatsapp-dispatch",
+      "name": "Send WhatsApp Template",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [860, 300]
+    }
+  ],
+  "connections": {
+    "Atithi Backend Webhook": {
+      "main": [[{ "node": "Route Atithi Event", "type": "main", "index": 0 }]]
+    },
+    "Route Atithi Event": {
+      "main": [
+        [{ "node": "Send WhatsApp Template", "type": "main", "index": 0 }],
+        [{ "node": "Send WhatsApp Template", "type": "main", "index": 0 }],
+        [{ "node": "Send WhatsApp Template", "type": "main", "index": 0 }],
+        [{ "node": "Send WhatsApp Template", "type": "main", "index": 0 }],
+        [{ "node": "Send WhatsApp Template", "type": "main", "index": 0 }],
+        [{ "node": "Send WhatsApp Template", "type": "main", "index": 0 }],
+        [{ "node": "Send WhatsApp Template", "type": "main", "index": 0 }]
+      ]
+    }
+  },
+  "active": false,
+  "settings": { "executionOrder": "v1" }
+}

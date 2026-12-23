@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#2A040D"/>
+  <circle cx="400" cy="300" r="230" fill="#3D0614" stroke="#C89B3C" stroke-opacity="0.4" stroke-width="2"/>
+  <ellipse cx="400" cy="315" rx="185" ry="118" fill="#E8C78E" stroke="#A67D27" stroke-width="4"/>
+  <ellipse cx="385" cy="295" rx="145" ry="85" fill="#F2D9AA"/>
+  <ellipse cx="340" cy="285" rx="26" ry="16" fill="#B67E39" opacity="0.55"/>
+  <ellipse cx="445" cy="308" rx="34" ry="18" fill="#A66E2A" opacity="0.5"/>
+  <ellipse cx="395" cy="342" rx="24" ry="13" fill="#B67E39" opacity="0.45"/>
+  <circle cx="360" cy="270" r="5" fill="#3A6B35"/>
+  <circle cx="420" cy="292" r="4.5" fill="#3A6B35"/>
+  <circle cx="455" cy="275" r="5" fill="#3A6B35"/>
+  <circle cx="385" cy="322" r="4" fill="#3A6B35"/>
+  <circle cx="325" cy="310" r="4" fill="#3A6B35"/>
+  <text x="400" y="535" text-anchor="middle" fill="#E2BE6E" font-family="Georgia, serif" font-size="24" letter-spacing="4">TANDOOR BREADS</text>
+</svg>

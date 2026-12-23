@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-burgundy-950: #2a040d;
+  --color-burgundy-900: #3d0614;
+  --color-burgundy-800: #5c0a1e;
+  --color-burgundy-700: #78122b;
+  --color-burgundy-600: #931c39;
+  --color-cream-50: #fffdf9;
+  --color-cream-100: #faf5ee;
+  --color-cream-200: #f3eae0;
+  --color-cream-300: #e5d8c8;
+  --color-gold-400: #e2be6e;
+  --color-gold-500: #c89b3c;
+  --color-gold-600: #a67d27;
+  --color-ink-900: #1e1316;
+  --color-ink-700: #3f2f34;
+  --color-ink-500: #6b585e;
+  --font-serif: "Cormorant Garamond", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #faf5ee;
+    color: #1e1316;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #faf5ee;
+    color: #1e1316;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+  }
+}
+
+.gold-hairline {
+  border-color: rgba(200, 155, 60, 0.32);
+}
+
+.atithi-card {
+  background-color: #fffdf9;
+  border: 1px solid rgba(92, 10, 30, 0.1);
+  box-shadow: 0 4px 20px -4px rgba(30, 19, 22, 0.06);
+}
+
+.atithi-card-dark {
+  background-color: #2f0610;
+  border: 1px solid rgba(200, 155, 60, 0.22);
+}
